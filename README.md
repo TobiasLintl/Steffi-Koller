@@ -5,6 +5,7 @@ Website, Shop-Anbindung, Kundenkonto, Lernplattform und Adminbereich für www.se
 - Arbeitsgrundlage für Claude Code: [`CLAUDE.md`](CLAUDE.md)
 - Meilensteinplan und Status: [`docs/MEILENSTEINE.md`](docs/MEILENSTEINE.md)
 - Betrieb, Deployment, Backups, Go-Live-Checkliste: [`docs/BETRIEB.md`](docs/BETRIEB.md)
+- Vor dem Go-Live testen (Testzugänge, lokal, Staging): [`docs/TESTEN.md`](docs/TESTEN.md)
 - Pflichtenheft: [`docs/Seelenzeit_Pflichtenheft.docx`](docs/Seelenzeit_Pflichtenheft.docx)
 
 ## Funktionsumfang (Stufe 1)
